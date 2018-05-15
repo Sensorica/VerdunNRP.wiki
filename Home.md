@@ -1,5 +1,8 @@
 VerdunNRP is a fork from Sensorica NRP documented here https://github.com/Sensorica/valuenetwork 
 
+**Live version**
+http://verdun.valnet.webfactional.com/ 
+
 **Other projects**
 https://github.com/valueflows/valueflows 
 
